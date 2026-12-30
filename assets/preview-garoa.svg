@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="462" viewBox="0 0 840 462" role="img" aria-label="Bat themed with SP Night Garoa">
+  <style>.mono { font: 15px ui-monospace, 'JetBrains Mono', 'Fira Code', Menlo, monospace; }</style>
+  <rect width="840" height="462" rx="12" fill="#1c1e20"/>
+  <rect x="0.5" y="0.5" width="839" height="461" rx="11.5" fill="none" stroke="#414346"/>
+  <text x="26" y="44" xml:space="preserve" class="mono"><tspan fill="#e3a068">~/sp-night </tspan><tspan fill="#7993cb">❯ </tspan><tspan fill="#c7cdd6">bat palette.go</tspan></text>
+  <text x="26" y="96" xml:space="preserve" class="mono"><tspan fill="#767d88">  1  </tspan><tspan fill="#8d949f">// Ratio is the contrast of two colours.</tspan></text>
+  <text x="26" y="122" xml:space="preserve" class="mono"><tspan fill="#767d88">  2  </tspan><tspan fill="#7993cb">func </tspan><tspan fill="#77babf">Ratio</tspan><tspan fill="#8d949f">(</tspan><tspan fill="#56b19f">fg</tspan><tspan fill="#8d949f">, </tspan><tspan fill="#56b19f">bg </tspan><tspan fill="#af97d3">Colour</tspan><tspan fill="#8d949f">) </tspan><tspan fill="#e7cb8a">float64 </tspan><tspan fill="#8d949f">{</tspan></text>
+  <text x="26" y="148" xml:space="preserve" class="mono"><tspan fill="#767d88">  3  </tspan><tspan fill="#7993cb">    if </tspan><tspan fill="#c7cdd6">fg </tspan><tspan fill="#77babf">== </tspan><tspan fill="#c7cdd6">bg </tspan><tspan fill="#8d949f">{</tspan></text>
+  <text x="26" y="174" xml:space="preserve" class="mono"><tspan fill="#767d88">  4  </tspan><tspan fill="#7993cb">        return </tspan><tspan fill="#e3a068">1.0</tspan></text>
+  <text x="26" y="200" xml:space="preserve" class="mono"><tspan fill="#767d88">  5  </tspan><tspan fill="#8d949f">    }</tspan></text>
+  <text x="26" y="226" xml:space="preserve" class="mono"><tspan fill="#767d88">  6  </tspan><tspan fill="#c7cdd6">    log.</tspan><tspan fill="#77babf">Printf</tspan><tspan fill="#8d949f">(</tspan><tspan fill="#9acaa2">"%s on %s</tspan><tspan fill="#56b19f">\n</tspan><tspan fill="#9acaa2">"</tspan><tspan fill="#8d949f">, fg, bg)</tspan></text>
+  <text x="26" y="384" class="mono" fill="#767d88" font-size="12">syntax roles</text>
+  <rect x="26.0" y="396" width="82.2" height="26" rx="4" fill="#7993cb"/>
+  <rect x="114.2" y="396" width="82.2" height="26" rx="4" fill="#77babf"/>
+  <rect x="202.4" y="396" width="82.2" height="26" rx="4" fill="#af97d3"/>
+  <rect x="290.7" y="396" width="82.2" height="26" rx="4" fill="#56b19f"/>
+  <rect x="378.9" y="396" width="82.2" height="26" rx="4" fill="#e3a068"/>
+  <rect x="467.1" y="396" width="82.2" height="26" rx="4" fill="#e7cb8a"/>
+  <rect x="555.3" y="396" width="82.2" height="26" rx="4" fill="#9acaa2"/>
+  <rect x="643.6" y="396" width="82.2" height="26" rx="4" fill="#d87676"/>
+  <rect x="731.8" y="396" width="82.2" height="26" rx="4" fill="#8d949f"/>
+</svg>
